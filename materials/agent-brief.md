@@ -71,7 +71,7 @@ paragraph, or drop a component to fit.
   numbers will differ", never invented outputs as if run.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. No Chinese terms are needed on these pages.
 - Titles, widget ids and class names must not collide with siblings. Do not reuse these titles:
   "Why docs fail", "Sentences that work", "Structure readers scan", "The README", "Diataxis",
